@@ -1,0 +1,6 @@
+{
+  "name": "Prompt Arrange",
+  "description": "Your AI Prompt Vault. Save, organize, search, copy, and share your favorite AI prompts.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
